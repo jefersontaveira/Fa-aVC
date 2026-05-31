@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+@theme {
+  --color-fundo: #121212;
+  --color-neon: #39FF14;
+  --color-dourado: #FFD700;
+}
+
+body {
+  background-color: var(--color-fundo);
+  color: #ffffff;
+}
